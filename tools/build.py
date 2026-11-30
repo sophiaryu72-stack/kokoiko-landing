@@ -41,7 +41,8 @@ class Page:
 <meta property="og:image" content="{SITE_URL}/img/ogp.png">
 <meta property="og:locale" content="{OG_LOCALE[self.lang]}">
 <meta name="twitter:card" content="summary_large_image">
-{alts}<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+{alts}<link rel="icon" href="/img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
@@ -55,7 +56,7 @@ class Page:
 
     def header(self, right=''):
         return f'''<header class="site-header">
-  <a class="logo" href="index.html" aria-label="{e(self.t["logo_aria"])}"><span class="k1">ここ</span><span class="k2">いこ</span></a>
+  <a class="logo" href="index.html" aria-label="{e(self.t["logo_aria"])}"><img src="/img/logo.png" alt="KOKOIKO ここいこ" width="155" height="40"></a>
   {right}
 </header>
 '''

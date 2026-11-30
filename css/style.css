@@ -265,3 +265,4 @@ details.more .inner { padding: 4px 14px 2px; }
 .dot-btn, .dot-btn.on { width: 44px; }
 .cal { padding: 6px; }
 .pg-links a { display: inline-block; padding: 12px 0; margin: -6px 0; }
+.logo img { height: 40px; width: auto; display: block; }
